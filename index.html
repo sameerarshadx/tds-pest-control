@@ -23,8 +23,8 @@
   --pad:clamp(20px,5vw,72px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;overflow-x:hidden;overflow-x:clip;position:relative;width:100%}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
@@ -32,8 +32,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .red{color:var(--red)}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
-.grain{position:fixed;inset:-50%;pointer-events:none;z-index:200;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1s steps(4) infinite}
-@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1s steps(4) infinite}
+@keyframes gr{0%{background-position:0 0}25%{background-position:-37px 21px}50%{background-position:29px -43px}75%{background-position:-19px -11px}}
 
 /* line reveal */
 .lines .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
@@ -256,7 +256,8 @@ form{display:grid;gap:26px;align-content:start}
 .fl textarea{resize:vertical;min-height:90px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{margin:0;cursor:pointer}
-.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{position:relative}
+.chips input{position:absolute;left:0;top:0;width:1px!important;height:1px;padding:0!important;border:0!important;opacity:0;pointer-events:none}
 .chips span{display:inline-block;padding:9px 15px;border-radius:99px;border:1px solid rgba(244,239,230,.22);font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:rgba(244,239,230,.8);transition:all .25s}
 .chips input:checked+span{background:var(--cream);color:var(--ink);border-color:var(--cream)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
