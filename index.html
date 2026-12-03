@@ -66,7 +66,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
 /* ---------- HERO (torch) ---------- */
 .hero{position:relative;height:100svh;min-height:640px;background:#050403;color:var(--cream);overflow:hidden;cursor:none}
-.hero .bg{position:absolute;inset:-4%;background:url(media/nest-hero.jpg) 62% 45%/cover;filter:saturate(1.05) contrast(1.05);transform:scale(1.04);animation:drift 22s ease-in-out infinite alternate}
+.hero .bg{position:absolute;inset:-4%;background:url(media/nest-hero-ireland.jpg) 58% 46%/cover;filter:saturate(1.05) contrast(1.05);transform:scale(1.04);animation:drift 22s ease-in-out infinite alternate}
 @keyframes drift{to{transform:scale(1.11) translate(-1.5%,1%)}}
 .hero .dark{position:absolute;inset:0;background:radial-gradient(circle var(--r,230px) at var(--x,70%) var(--y,45%),rgba(5,4,3,0) 0%,rgba(5,4,3,.25) 45%,rgba(5,4,3,.93) 100%);transition:background .05s}
 .hero .vig{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,4,3,.92) 0%,rgba(5,4,3,.55) 38%,rgba(5,4,3,0) 62%),linear-gradient(0deg,rgba(5,4,3,.8),rgba(5,4,3,0) 30%)}
@@ -614,7 +614,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* ---------- pest finder ---------- */
 const PESTS=[
-  {t:'Wasps',s:'Busiest May–Sept',img:'media/wasp.jpg',signs:['Steady traffic in and out of one spot under the eaves, a vent or a wall','A papery grey nest in the attic, shed or a hedge','Wasps turning up indoors, often near windows'],do:['Locate and treat the nest, high up or hard to reach included','Remove the nest afterwards where it can be reached','Advice so they don’t move back in next year']},
+  {t:'Wasps',s:'Busiest May–Sept',img:'media/wasp-ireland.jpg',signs:['Steady traffic in and out of one spot under the eaves, a vent or a wall','A papery grey nest in the attic, shed or a hedge','Wasps turning up indoors, often near windows'],do:['Locate and treat the nest, high up or hard to reach included','Remove the nest afterwards where it can be reached','Advice so they don’t move back in next year']},
   {t:'Bees',s:'Relocated, not killed',img:'media/bumble.jpg',signs:['A swarm hanging off a branch, fence or wall','Bees coming and going from a chimney or a gap in brickwork','Bumblebees nesting in a compost heap or under decking'],do:['Identify whether they’re bees or wasps first','Remove the colony and relocate it wherever possible','Leave bumblebees alone where they’re doing no harm']},
   {t:'Rats',s:'Homes, farms & yards',img:'media/rat.jpg',signs:['Burrows and runs along walls, sheds or drains','Droppings, gnawed bags or feed, greasy rub marks','Scratching in the walls or under floors at night'],do:['Survey the property and find how they’re getting in','Targeted baiting and trapping, placed safely away from children and pets','Proofing and follow-up visits until they’re gone']},
   {t:'Mice',s:'Most common in winter',img:'media/mouse.jpg',signs:['Small dark droppings in presses and behind appliances','Nibbled packaging or nesting material','Scratching in the ceiling or skirting at night'],do:['Find entry points, often smaller than you’d think','Discreet baiting and trapping in the right places','Proofing advice so they stay out']},
